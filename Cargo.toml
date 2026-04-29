@@ -1,0 +1,10 @@
+[package]
+name = "hegel-game"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+hegeltest = { path = "../hegel-rust" }
+ratatui = "0.29"
+crossterm = "0.28"
+arboard = "3"

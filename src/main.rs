@@ -216,7 +216,7 @@ impl App {
     fn final_share_text(&self) -> String {
         let total: i32 = self.completed_levels.iter().map(|l| l.score).sum();
         let max_total = MAX_SCORE * NUM_LEVELS as i32;
-        let mut s = format!("Hegel Game · {total}/{max_total}\n");
+        let mut s = format!("PBT Game · {total}/{max_total}\n");
         for (i, lvl) in self.completed_levels.iter().enumerate() {
             let bugs = "🐛".repeat(lvl.bugs_caught);
             let picks = "🔍".repeat(lvl.properties_used);

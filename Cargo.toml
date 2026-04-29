@@ -1,10 +1,10 @@
 [package]
-name = "hegel-game"
+name = "pbt-game"
 version = "0.1.0"
 edition = "2021"
 
 [dependencies]
-hegeltest = { path = "../hegel-rust" }
+hegeltest = { git = "https://github.com/hegeldev/hegel-rust" }
 ratatui = "0.29"
 crossterm = "0.28"
 arboard = "3"
